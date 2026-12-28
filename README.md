@@ -10,7 +10,7 @@ Do not post lab PDFs, patient details or other medical information in public iss
 
 These seven text-based reports contain invented results for SAMPLE, PERSON. Use a dedicated test device for import tests. The files exercise report parsing and duplicate handling. Importron transcribes results and does not interpret them.
 
-[Run the first sample in the browser checker](https://astrojams-apps.vercel.app/lab-pdf-check/?utm_source=importron-fixture-readme#samples) to see its page count, text coverage and layout markers. Choose **Check the sample PDF**. The first report has six pages, selectable text on all six and the Health Gorilla marker.
+[Run the first sample in the browser checker](https://astrojamsone.com/lab-pdf-check/?utm_source=importron-fixture-readme#samples) to see its page count, text coverage and layout markers. Choose **Check the sample PDF**. The first report has six pages, selectable text on all six and the Health Gorilla marker.
 
 | File | Test case |
 | --- | --- |
